@@ -10,8 +10,6 @@
 Данный язык я (Antarktidov) сделал, чтобы вести что-то вроде личных заметок. Взял то, что больше всего мне нравится в Markdown и Вики-разметке. И, что смог, то и реализовал. Не судите строго, первый языке всё-таки. Но замечания и предложения по улучшению (если вы пользователь) и советы (если вы опытный разработчик языков) оставляйте в разделе [issues](https://github.com/Antarktidov/Antarktidov-Markup-Language/issues).
 
 ## Начало работы
-**Актуально для версии [alpha-1.1.3](https://github.com/Antarktidov/Antarktidov-Markup-Language/releases/tag/alpha-1.1.3)**
-
 Скачать язык можно со страницы [releases](https://github.com/Antarktidov/Antarktidov-Markup-Language/releases). Просто скачиваете exe-шник и всё. Чтобы можно было вызвать язык из любого места, нужно добавить путь к нему в переменную PATH. О том, как это сделать, см. на сайте [remontka.pro](https://remontka.pro/add-to-path-variable-windows/).
 После добавления нужно в папке, где вы будете работать с языком, создать файл ``.env``.
 Пример содержимого:
@@ -39,7 +37,6 @@ aml hello.aml hello.html
 
 Теперь рассмотрим синтаксис подробнее:
 ## Синтаксис
-**Актуально для версии [alpha-1.1.3](https://github.com/Antarktidov/Antarktidov-Markup-Language/releases/tag/alpha-1.1.3)**
 
 ### Заголовки
 Язык поддерживает заголовки как в Markdown:
@@ -105,6 +102,9 @@ html:
 ```
 ```markdown
 [Текст внешней ссылки](https://example.com/) !(https://example.com/картинка.png) !(https://example.com/картинка-с-указанием-ширины.png)[200]
+```
+```xml
+<spoiler>Текст под спойлером</spoiler>
 ```
 ### Галерея
 Данный язык поддерживает галереи, как в MediaWiki (ограничено):
