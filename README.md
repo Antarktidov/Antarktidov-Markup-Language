@@ -259,3 +259,6 @@ html_lang=ru
 css="stylefile,stylefile2"
 js="script1,script2,script3"
 ```
+## Расширение для vs code
+* [Расшрение от FoldWind](https://github.com/FoldWind/aml-highlighter)
+* [Форк от Antarktidov](https://github.com/Antarktidov/aml-highlighter)
